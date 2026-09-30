@@ -1498,6 +1498,8 @@
     "Rate": "Rate",
     "ReadInputAtNativeFramerate": "Read input at native frame rate",
     "ReadInputAtNativeFramerateHelp": "Enabling this option may resolve some issues, e.g. live streams stopping prematurely.",
+    "PreserveChannelIcons": "Preserve Channel Icons",
+    "PreserveChannelIconsHelp": "Prevent guide refreshes from replacing existing channel icons.",
     "RecentlyWatched": "Recently watched",
     "RecommendationBecauseYouLike": "Because you like {0}",
     "RecommendationBecauseYouWatched": "Because you watched {0}",
